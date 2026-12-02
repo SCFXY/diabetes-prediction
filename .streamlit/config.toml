@@ -1,0 +1,8 @@
+[server]
+# 沙箱通过反向代理对外提供服务，需关闭 XSRF 校验与 CORS
+enableXsrfProtection = false
+enableCORS = false
+headless = true
+
+[browser]
+gatherUsageStats = false

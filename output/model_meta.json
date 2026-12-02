@@ -1,0 +1,17 @@
+{
+  "best_model": "LogisticRegression",
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_n": 614,
+  "test_n": 154
+}
